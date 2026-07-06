@@ -1,0 +1,273 @@
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\NGUYỄN TRỌNG NGUYÊN_2001230589\NGUYỄN TRỌNG NGUYÊN_2001230589\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.exe.config
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\NGUYỄN TRỌNG NGUYÊN_2001230589\NGUYỄN TRỌNG NGUYÊN_2001230589\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.exe
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\NGUYỄN TRỌNG NGUYÊN_2001230589\NGUYỄN TRỌNG NGUYÊN_2001230589\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.pdb
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\NGUYỄN TRỌNG NGUYÊN_2001230589\NGUYỄN TRỌNG NGUYÊN_2001230589\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.AssemblyReference.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\NGUYỄN TRỌNG NGUYÊN_2001230589\NGUYỄN TRỌNG NGUYÊN_2001230589\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.Login_Form.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\NGUYỄN TRỌNG NGUYÊN_2001230589\NGUYỄN TRỌNG NGUYÊN_2001230589\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.Properties.Resources.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\NGUYỄN TRỌNG NGUYÊN_2001230589\NGUYỄN TRỌNG NGUYÊN_2001230589\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.GenerateResource.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\NGUYỄN TRỌNG NGUYÊN_2001230589\NGUYỄN TRỌNG NGUYÊN_2001230589\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.CoreCompileInputs.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\NGUYỄN TRỌNG NGUYÊN_2001230589\NGUYỄN TRỌNG NGUYÊN_2001230589\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.exe
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\NGUYỄN TRỌNG NGUYÊN_2001230589\NGUYỄN TRỌNG NGUYÊN_2001230589\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.pdb
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\NGUYỄN TRỌNG NGUYÊN_2001230589\NGUYỄN TRỌNG NGUYÊN_2001230589\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.exe.config
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.AssemblyReference.cache
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.exe.config
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.mainFrom.resources
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmQuanly.resources
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmTiepNhanSuaChua.resources
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.Login_Form.resources
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.Properties.Resources.resources
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.GenerateResource.cache
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.CoreCompileInputs.cache
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.exe
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.pdb
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.exe.config
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.exe
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.pdb
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmLinhKien.resources
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmLichSuMuaBan.resources
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.AssemblyReference.cache
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.BAOCAO_THONGKE.resources
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmLichSuMuaBan.resources
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmLinhKien.resources
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.mainFrom.resources
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmQuanly.resources
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmTiepNhanSuaChua.resources
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.Login_Form.resources
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.Properties.Resources.resources
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.QLYXE.resources
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.GenerateResource.cache
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.CoreCompileInputs.cache
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.exe
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.pdb
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.exe.config
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.exe
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.pdb
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmphieusuachua.resources
+D:\công nghệ . Net\DoAn\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.exe.config
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.exe.config
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.exe
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.pdb
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.AssemblyReference.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.BAOCAO_THONGKE.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmLichSuMuaBan.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmLinhKien.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.mainFrom.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmQuanly.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmTiepNhanSuaChua.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.Login_Form.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmphieusuachua.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.Properties.Resources.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.QLYXE.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.GenerateResource.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.CoreCompileInputs.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.exe
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.pdb
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.exe.config
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.AssemblyReference.cache
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.BaoCaoDoanhThu_Form.resources
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.BAOCAO_THONGKE.resources
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmLichSuMuaBan.resources
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmLinhKien.resources
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.mainFrom.resources
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmQuanly.resources
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmReportViewer.resources
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmTiepNhanSuaChua.resources
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.HoaDonBanHang_Form.resources
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.KhachHang_Form.resources
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.Login_Form.resources
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmphieusuachua.resources
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.Properties.Resources.resources
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.QLYXE.resources
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.GenerateResource.cache
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.CoreCompileInputs.cache
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.exe.config
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.exe
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.pdb
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\bin\Debug\stdole.dll
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.Up2Date
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.exe
+C:\Users\loc31\Desktop\ĐỒ ÁN CUỐI KỲ1\ĐỒ ÁN CUỐI KỲ1\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.pdb
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.exe.config
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.exe
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.pdb
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.Shared.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\stdole.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.AssemblyReference.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.BaoCaoDoanhThu_Form.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmLichSuMuaBan.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmLinhKien.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.mainFrom.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmQuanly.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmReportViewer.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmTiepNhanSuaChua.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.HoaDonBanHang_Form.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.KhachHang_Form.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.Login_Form.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmphieusuachua.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.Properties.Resources.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.QLYXE.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.GenerateResource.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.CoreCompileInputs.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.Up2Date
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.exe
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.pdb
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.exe.config
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmChiTietPhieuSuaChua.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.exe
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.exe.config
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.Shared.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\stdole.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.AssemblyReference.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.BaoCaoDoanhThu_Form.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmChiTietPhieuSuaChua.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmLichSuMuaBan.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmLinhKien.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.mainFrom.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmQuanly.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmReportViewer.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmTiepNhanSuaChua.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.HoaDonBanHang_Form.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.KhachHang_Form.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.Login_Form.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmphieusuachua.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.Properties.Resources.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.QLYXE.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.GenerateResource.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.CoreCompileInputs.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.Up2Date
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.exe
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.pdb
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.pdb
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.exe.config
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.exe.config
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.exe
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.pdb
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\stdole.dll
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.AssemblyReference.cache
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.BaoCaoDoanhThu_Form.resources
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmChiTietPhieuSuaChua.resources
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmLichSuMuaBan.resources
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmLinhKien.resources
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.mainFrom.resources
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmQuanly.resources
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmReportViewer.resources
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmTiepNhanSuaChua.resources
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.HoaDonBanHang_Form.resources
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.KhachHang_Form.resources
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.Login_Form.resources
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmphieusuachua.resources
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.Properties.Resources.resources
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.QLYXE.resources
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.GenerateResource.cache
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.CoreCompileInputs.cache
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.Up2Date
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.exe
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.pdb
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.exe.config
+C:\Users\loc31\Desktop\QUẢN LÝ CỬA HÀNG XE GẮN MÁY\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.ResolveComReference.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.exe.config
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.exe
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\DOAN_CNNET.pdb
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.Shared.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\bin\Debug\stdole.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.AssemblyReference.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.ResolveComReference.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.BaoCaoDoanhThu_Form.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmChiTietPhieuSuaChua.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmLichSuMuaBan.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmLinhKien.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.mainFrom.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmQuanly.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmReportViewer.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmTaiKhoan.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmTiepNhanSuaChua.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.HoaDonBanHang_Form.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.KhachHang_Form.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.Login_Form.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.frmphieusuachua.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.Properties.Resources.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.QLYXE.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.TrangChu.resources
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.GenerateResource.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.CoreCompileInputs.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.csproj.Up2Date
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.exe
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.pdb
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\CÔNG NGHỆ .NET\LỘC 10_12\DOAN_CNNET\DOAN_CNNET\DOAN_CNNET\obj\Debug\DOAN_CNNET.exe.config
